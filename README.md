@@ -11,12 +11,12 @@
  
 ## About me
  
-- 🎓 Final-semester student of **Artificial Intelligence Engineering** at **ESCOM – Instituto Politécnico Nacional (IPN)**, Mexico City.
-- 💼 Currently an **intern at DSV** (global transport & logistics).
-- 🧠 Interested in **Machine Learning, Natural Language Processing, Retrieval-Augmented Generation (RAG) and AI Agents**.
-- 🌐 I also build **web applications**, from backend APIs to interactive front-ends.
-- ☁️ Completed **Google Cloud Computing Foundations**.
-- 🗣️ Spanish (native) · English (B2, upper-intermediate)
+-  Final-semester student of **Artificial Intelligence Engineering** at **ESCOM – Instituto Politécnico Nacional (IPN)**, Mexico City.
+-  Currently an **intern at DSV** (global transport & logistics).
+-  Interested in **Machine Learning, Natural Language Processing, Retrieval-Augmented Generation (RAG) and AI Agents**.
+-  I also build **web applications**, from backend APIs to interactive front-ends.
+-  Completed **Google Cloud Computing Foundations**.
+-  Spanish (native) · English (B2, upper-intermediate) · French A1 basic
  
 ---
  
@@ -84,6 +84,6 @@ Interactive scroll-driven website for the Archaeology Department and the Histori
 ---
  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&hide_border=true" height="150"/>
+  <img src="[https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&hide_border=true](https://github.com/laylakher/archivo_fotografico)&layout=compact&hide_border=true" height="150"/>
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO](https://github.com/yareeli21/indagata)&layout=compact&hide_border=true" height="150"/>
 </p>
